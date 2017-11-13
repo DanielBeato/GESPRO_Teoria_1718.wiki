@@ -14,12 +14,10 @@ Incremento
 **Respuestas:**
 
 `1)	La primera opción es la correcta porque los trabajos que debe realizar el equipo`
-   	`no hace en la primera etapa y el resultado de cada sprint es el incremento`
-
+   	`no hace en la primera etapa y el resultado de cada sprint es el incremento`  
 `2)	La segunda opción es la correcta porque los trabajos se realizan en el sprint no `
-	`antes.`
-
-`3)	La tercera es la correcta ya que el incremento es el resultado del sprint`
+	`antes.`  
+`3)	La tercera es la correcta ya que el incremento es el resultado del sprint`  
 
 --------------------------------------------------
 
@@ -28,14 +26,14 @@ Incremento
 **Pregunta 2-Marcar las correctas:**
 
 Sprint es:
-- Iteración de desarrollo con un tiempo determinado 
-- Es el núcleo central que proporciona la base de desarrollo iterativo e incremental. 
-- Es el rol más importante del sistema scrum 
+- Iteración de desarrollo con un tiempo determinado  
+- Es el núcleo central que proporciona la base de desarrollo iterativo e incremental.  
+- Es el rol más importante del sistema scrum  
 
-**Respuesta:**
-`(Verdadera: El sprint es el periodo de trabajo en el método scrum)`
-`(Verdadera: El sprint es la distribución a cada ciclo de desarrollo)`
-`(Esta respuesta es incorrecta pues el sprint no es un rol  y no tiene nada que ver)`
+**Respuesta:**  
+`(Verdadera: El sprint es el periodo de trabajo en el método scrum)`  
+`(Verdadera: El sprint es la distribución a cada ciclo de desarrollo)`  
+`(Esta respuesta es incorrecta pues el sprint no es un rol  y no tiene nada que ver)`  
 
 --------------------------------------------------
 
@@ -52,7 +50,7 @@ Scrum crear "campos de Scrum" son:
 
 
 
-**Respuestas:**
+**Respuestas:**  
  `a.) Falso`  
  `b.) Verdadero, el equipo debe poder auto-organizarse y tomar decisiones`  
  `c.) Verdadero, los miembros del equipo deben confiar en los otros y en sus capacidades`  
@@ -63,14 +61,14 @@ Scrum crear "campos de Scrum" son:
 **Pregunta 4-Selección**
 
 
-De las siguientes opciones, selecciona las que correspondan con formas de controlar la evolución de proyecto según la gestión ágil:
+De las siguientes opciones, selecciona las que correspondan con formas de controlar la evolución de proyecto según la gestión ágil:  
 -Colaboración  
 -Desarrollo individual  
 -Desarrollo incremental  
 -Gestión individual  
 -Visión general del proceso  
 
-**Respuesta:**
+**Respuesta:**  
 `(En la gestión ágil es imprescindible la colaboración para controlar el avance de un proyecto en equipo)`  
 `(Falso, no corresponde, más propio de la Gestión Tradicional)`  
 `(Verdadero, al final de cada iteración se inspecciona y se evalúa)`  
