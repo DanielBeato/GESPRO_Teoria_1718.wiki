@@ -1,5 +1,6 @@
 1.¿Qué se ha hecho?  
-En los tres días anteriores, Daniel Beato, Mario Ubierna y Miguel Pérez realizaron la wiki. Se dividió el trabajo entre todos los miembros, cada uno leyó todo pero se especificó en una parte, proponiendo una pregunta por persona.
+En los tres días anteriores, Daniel Beato, Mario Ubierna y Miguel Pérez realizaron la wiki. Se dividió el trabajo entre todos los miembros, cada uno leyó todo pero se especificó en una parte, proponiendo una pregunta por persona.  
+Corregir contenido de días anteriores
 
 2.¿Qué hacer hoy?  
 Punto 1. Se elige a David Cacho para escribir el acta.    
