@@ -53,10 +53,10 @@ Scrum crear "campos de Scrum" son:
 
 
 **Respuestas:**
- a.) Falso
- b.) Verdadero, el equipo debe poder auto-organizarse y tomar decisiones
- c.) Verdadero, los miembros del equipo deben confiar en los otros y en sus capacidades
- d.) Falso
+ `a.) Falso`
+ `b.) Verdadero, el equipo debe poder auto-organizarse y tomar decisiones`
+ `c.) Verdadero, los miembros del equipo deben confiar en los otros y en sus capacidades`
+ `d.) Falso`
 
 --------------------------------------------------
 
