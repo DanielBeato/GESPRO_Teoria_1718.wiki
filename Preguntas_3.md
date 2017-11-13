@@ -1,4 +1,4 @@
-**Pregunta 1-Desplegable**
+**Pregunta 1-Desplegable**  
 Todas las opciones pueden tener estas tres soluciones:
 * lista de requisitos de usuario que a partir de la visión inicial del producto crece y evoluciona durante el desarrollo.
 * lista de los trabajos que debe realizar el equipo durante el sprint para generar el incremento previsto.
