@@ -45,10 +45,10 @@ Sprint es:
 Algunos de los valores que hacen posible a las prácticas de
 Scrum crear "campos de Scrum" son:
 
- a.) Equipos separados sin contacto entre ellos
- b.) Autonomía (empowerment) del equipo
- c.) Respeto en el equipo
- d.) Foco en el entregable final
+ a.) Equipos separados sin contacto entre ellos 
+ b.) Autonomía (empowerment) del equipo 
+ c.) Respeto en el equipo 
+ d.) Foco en el entregable final 
 
 
 
