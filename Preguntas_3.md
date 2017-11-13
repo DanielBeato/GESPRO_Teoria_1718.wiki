@@ -53,10 +53,10 @@ Scrum crear "campos de Scrum" son:
 
 
 **Respuestas:**
- `a.) Falso`
- `b.) Verdadero, el equipo debe poder auto-organizarse y tomar decisiones`
- `c.) Verdadero, los miembros del equipo deben confiar en los otros y en sus capacidades`
- `d.) Falso`
+ `a.) Falso`  
+ `b.) Verdadero, el equipo debe poder auto-organizarse y tomar decisiones`  
+ `c.) Verdadero, los miembros del equipo deben confiar en los otros y en sus capacidades`  
+ `d.) Falso`  
 
 --------------------------------------------------
 
@@ -64,15 +64,15 @@ Scrum crear "campos de Scrum" son:
 
 
 De las siguientes opciones, selecciona las que correspondan con formas de controlar la evolución de proyecto según la gestión ágil:
--Colaboración 
--Desarrollo individual 
--Desarrollo incremental 
--Gestión indivudial 
--Visión general del proceso 
+-Colaboración  
+-Desarrollo individual  
+-Desarrollo incremental  
+-Gestión individual  
+-Visión general del proceso  
 
 **Respuesta:**
-`(En la gestión ágil es imprescindible la colaboración para controlar el avance de un proyecto en equipo)`
-`(Falso, no corresponde, más propio de la Gestión Tradicional)`
-`(Verdadero, al final de cada iteración se inspecciona y se evalúa)`
-`(Falso, no corresponde, más propio de la Gestión Tradicional)`
-`(Verdadero, debemos separar el proyecto en pequeños Sprints)`
+`(En la gestión ágil es imprescindible la colaboración para controlar el avance de un proyecto en equipo)`  
+`(Falso, no corresponde, más propio de la Gestión Tradicional)`  
+`(Verdadero, al final de cada iteración se inspecciona y se evalúa)`  
+`(Falso, no corresponde, más propio de la Gestión Tradicional)`  
+`(Verdadero, debemos separar el proyecto en pequeños Sprints)`  
