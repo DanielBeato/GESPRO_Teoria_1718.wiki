@@ -46,20 +46,20 @@ D: Marcar esta
 
 Relaciona cada responsabilidad de Scrum Manager con el rol que la asume:  
 
-Propietario del producto	Seleccione uno<>  
+Propietario del producto:	Seleccione uno<>  
 
-Equipo				Seleccione uno<>  
+Equipo:				Seleccione uno<>  
 
-Team Leader (Scrum Leader)	Seleccione uno<>  
+Team Leader (Scrum Leader):	Seleccione uno<>  
   
   
 Respuestas:  
   
-Propietario del producto	<Producto> 	(relativas a la
+Propietario del producto:	<Producto> 	(relativas a la
 						definición desde la visión, la priorización del
 						trabajo y la financiación del proyecto.)  
 
-Equipo				<Auto-organización, Tecnología ágil>	(realizan el proyecto)  
+Equipo:				<Auto-organización, Tecnología ágil>	(realizan el proyecto)  
 
-Team Leader (Scrum Leader)	<Garantía de funcionamiento en el proyecto>	(persona experta 
+Team Leader (Scrum Leader):	<Garantía de funcionamiento en el proyecto>	(persona experta 
 										en Scrum ajena al equipo)  
