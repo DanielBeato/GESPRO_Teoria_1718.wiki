@@ -1,0 +1,2 @@
+En el G6 piensan lo mismo que nuestro grupo en cuanto al reparto de los trabajos, sin embargo nosotros no leemos todo el tema por falta de tiempo. Ellos tampoco especifican cómo reparten los tipos de pregunta.  
+Otro punto interesante, hemos tenido el mismo problema sobre cómo realizar los saltos de línea al igual que el otro grupo.
