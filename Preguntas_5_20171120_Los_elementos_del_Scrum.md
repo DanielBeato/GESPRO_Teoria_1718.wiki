@@ -1,5 +1,5 @@
 # Pregunta 1  
-**Completa:**
+**Completa:**  
 Los requisitos del sistema son el entorno del .......  
 Los requisitos del ......  son el entorno de la solución  
 Lista de funcionalidades que necesita el cliente es .....  
@@ -30,7 +30,7 @@ Parte del sistema desarrollada en un sprint es ....
   
 # Pregunta 3  
   
-**Elige las respuestas correctas:  **
+**Elige las respuestas correctas:**  
   
 Las opciones de formato y soporte de la pila del sprint son:  
   
