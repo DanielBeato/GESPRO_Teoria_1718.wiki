@@ -37,7 +37,7 @@ En el seguimiento del sprint:
 Dentro de las precondiciones de la reunión de planificación del sprint:  
 El propietario del producto tiene preparada la pila del .......... , con su criterio de prioridad para el ........, y un nº suficiente de elementos para desarrollar en el ........ .  
 
-**Solución**
+**Solución**  
 producto (La pila del producto debe estar preparada a la hora de la reunión para saber qué hay que hacer)  
 negocio (El producto se venderá en ese negocio)  
 sprint (Cada sprint está compuesto por varias tareas que se deben realizae en un tiempo determinado)  
