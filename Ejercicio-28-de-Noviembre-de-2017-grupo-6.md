@@ -37,3 +37,33 @@ d- Disminuye el tamaño de la tarea estimada
 Las respuestas correctas son las a y c  
 Las respuesta incorrecta es el aumentar el número de trabajadores, pues no influye negativamente en la complejidad de la estimacion  
 Disminuir el tamaño de la tarea estimada disminuye la complejidad de las técnicas de estimacion.
+
+***
+
+## Pregunta 4
+
+Elegir las respuestas correctas:  
+  
+En el diseño e implantación de métricas se debe considerar:  
+  
+1)Usar el menor número de métricas posible  
+  
+2)Usar el mayor número de métricas posible  
+  
+3)Comprobar si lo que vamos a medir es un indicador válido de lo que queremos conocer  
+  
+4)Comprobar que tenemos muchos indicadores  
+  
+  
+### RESPUESTAS:  
+  
+1)Verdadera: Medir es costoso y aññade burocracia, de modo que se premia la simplicidad.  
+   
+ 
+2)Falso: Por la misma razón que la respuesta a la pregunta primera.  
+   
+ 
+3)Verdadero: Medir no es un fin en sí mismo. Por lo tanto debería realizarse un profundo estudio de cada métrica.  
+   
+ 
+4)Falso: El número de indicadores no tiene nada que ver con la calidad de los mismos.
