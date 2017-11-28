@@ -59,8 +59,8 @@
 
 ***
 
-### Comentario del súper súper grupo 5
+### Comentario del gupo 5
 
-Una recomandación: Podrías emplear [esta guía](https://guides.github.com/features/mastering-markdown/) como nos han recomendado a nosotros para realizar una tabla en condiciones y que quede todo más limpio y bonito.  
-Tenéis una solución similar a la nuestra por lo que no tenemos mucho que comentar al respecto. Buen trabajo. Seguid así.  
+Una recomandación: Podrías emplear [esta gía](https://guides.github.com/features/mastering.markdown/) como nos han recomendado a nosotros para realizar una tabla y que quede todo limpio y bonito.  
+Tenéis una solución similar a la nuestra por lo que no tenemos mucho que comentar al respecto. Muy buen trabajo. Seguiz así.  
 
