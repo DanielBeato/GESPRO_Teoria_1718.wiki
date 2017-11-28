@@ -55,7 +55,7 @@ En el diseño e implantación de métricas se debe considerar:
 4)Comprobar que tenemos muchos indicadores  
   
   
-### RESPUESTAS:  
+### Respuestas:  
   
 1)Verdadera: Medir es costoso y aññade burocracia, de modo que se premia la simplicidad.  
    
