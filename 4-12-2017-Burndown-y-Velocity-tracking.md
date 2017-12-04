@@ -6,5 +6,5 @@ Lo correcto sería, independientemente de la organización de las tareas y asumi
   
   
   ![](https://github.com/DanielBeato/GESPRO_Teoria_1718/blob/master/photo_2017-12-04_12-14-59.jpg)   
-Como se observa en la imagen, se sigue la media. Los sprints duran aproximadamente todos lo mismo. Se puede observar un incremento en el último sprint, lo que puede indicar una mayor carga de trabajo en la etapa final, cunado la fecha de finalización del se va acercando.
+Como se observa en la imagen, se sigue la media. Los sprints duran aproximadamente todos lo mismo. Se puede observar un incremento en los últimos sprints, lo que puede indicar una mayor carga de trabajo en la etapa final, cunado la fecha de finalización se va acercando.
  
