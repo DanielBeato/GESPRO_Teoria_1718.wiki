@@ -17,11 +17,11 @@ c es una respuesta incorrecta, pues nos ayuda a una mejor vision y distribución
 
 3. Indica cuáles de la siguientes opciones pertenecen al Kanban:  
   
-3.1) Información (Verdadera)  
-3.2) Desarrollo (Falsa)  
-3.3) Control (Verdadera)  
-3.4) incremental (Falsa)  
-3.5) Gestión visual (Verdadera)  
+   1) Información (Verdadera)  
+   2) Desarrollo (Falsa)  
+   3) Control (Verdadera)  
+   4) incremental (Falsa)  
+   5) Gestión visual (Verdadera)  
   
 -----------  
 La primera opción es verdadera porque en esta fase se detecta problemas iniciales, favorece la comunicación  
